@@ -1,8 +1,8 @@
 Welcome to the RebootMySelf wiki!
 
-mysql erd : http://nass2013.tistory.com/entry/MySQLworkbench-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%9E%91%EC%84%B1%EB%B0%A9%EB%B2%95
+* mysql erd : http://nass2013.tistory.com/entry/MySQLworkbench-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%9E%91%EC%84%B1%EB%B0%A9%EB%B2%95
 
-method reference : https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html
+** method reference : https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html
 
 Static/Dynamic casting : https://blog.codefx.org/java/casting-in-java-8-and-beyond/
 
