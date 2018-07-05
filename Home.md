@@ -56,3 +56,5 @@ JPA (Java Persistance API)
 https://www.slideshare.net/ssusere4d67c/jpa-53004111
 https://docs.spring.io/spring-data/jpa/docs/1.7.0.RELEASE/reference/html/#jpa.query-methods
 ORM (Object-relational Mapping) : https://en.wikipedia.org/wiki/Object-relational_mapping
+
+react-native : https://academy.realm.io/kr/posts/react-native/
